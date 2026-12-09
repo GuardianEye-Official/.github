@@ -11,6 +11,15 @@
 [![Changelog](https://img.shields.io/badge/Changelog-What's_new-8250DF?style=flat-square)](https://getguardianeye.com/changelog)
 [![Releases](https://img.shields.io/badge/GitHub-Releases-1F2328?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/releases)
 [![Downloads](https://img.shields.io/github/downloads/GuardianEye-Official/Guardian.Eye/total?style=flat-square&label=Downloads&color=blue&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTExIDNoMnY5LjE3bDMuNTktMy41OEwxOCAxMGwtNiA2LTYtNiAxLjQxLTEuNDFMMTEgMTIuMTdWM3pNNSAxOGgxNHYySDV6Ii8+PC9zdmc+)](https://github.com/GuardianEye-Official/Guardian.Eye/releases)
+
+### Guardian Eye WebCamera
+
+Turn a spare phone into a camera for Guardian Eye — iOS and Android.
+
+[![App Store](https://img.shields.io/badge/App_Store-Guardian_Eye_WebCamera-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/guardian-eye-webcamera/id6785041398)
+[![Google Play](https://img.shields.io/badge/Google_Play-Guardian_Eye_WebCamera-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=eye.guardian.webcam)
+[![Website](https://img.shields.io/badge/Website-WebCamera-blue?style=flat-square)](https://getguardianeye.com/products/webcamera)
+
 ### Community and support
 
 [![Discussions](https://img.shields.io/badge/GitHub-Discussions-8250DF?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/discussions)
