@@ -4,7 +4,11 @@
 
 > No cloud. No subscriptions. No tracking. Your footage stays on your machine.
 
-### Product
+## Products
+
+### Guardian Eye NVR
+
+Desktop video surveillance (NVR) for Windows, Linux & macOS — cameras, recording and AI detection on your own computer.
 
 [![Website](https://img.shields.io/badge/Website-getguardianeye.com-blue?style=flat-square)](https://getguardianeye.com)
 [![Download](https://img.shields.io/badge/Download-Free-brightgreen?style=flat-square)](https://getguardianeye.com/download)
@@ -14,11 +18,12 @@
 
 ### Guardian Eye WebCamera
 
-Turn a spare phone into a camera for Guardian Eye — iOS and Android.
+Turn a spare phone into a camera for Guardian Eye NVR — iOS and Android.
 
 [![App Store](https://img.shields.io/badge/App_Store-Guardian_Eye_WebCamera-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/guardian-eye-webcamera/id6785041398)
 [![Google Play](https://img.shields.io/badge/Google_Play-Guardian_Eye_WebCamera-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=eye.guardian.webcam)
 [![Website](https://img.shields.io/badge/Website-WebCamera-blue?style=flat-square)](https://getguardianeye.com/products/webcamera)
+
 
 ### Community and support
 
