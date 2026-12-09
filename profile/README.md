@@ -10,7 +10,7 @@
 [![Download](https://img.shields.io/badge/Download-Free-brightgreen?style=flat-square)](https://getguardianeye.com/download)
 [![Changelog](https://img.shields.io/badge/Changelog-What's_new-8250DF?style=flat-square)](https://getguardianeye.com/changelog)
 [![Releases](https://img.shields.io/badge/GitHub-Releases-1F2328?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/releases)
-[![Downloads](https://img.shields.io/github/downloads/GuardianEye-Official/Guardian.Eye/total?style=flat-square&label=Downloads&color=0A84FF&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTExIDNoMnY5LjE3bDMuNTktMy41OEwxOCAxMGwtNiA2LTYtNiAxLjQxLTEuNDFMMTEgMTIuMTdWM3pNNSAxOGgxNHYySDV6Ii8+PC9zdmc+)](https://github.com/GuardianEye-Official/Guardian.Eye/releases)
+[![Downloads](https://img.shields.io/github/downloads/GuardianEye-Official/Guardian.Eye/total?style=flat-square&label=Downloads&color=blue&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTExIDNoMnY5LjE3bDMuNTktMy41OEwxOCAxMGwtNiA2LTYtNiAxLjQxLTEuNDFMMTEgMTIuMTdWM3pNNSAxOGgxNHYySDV6Ii8+PC9zdmc+)](https://github.com/GuardianEye-Official/Guardian.Eye/releases)
 ### Community and support
 
 [![Discussions](https://img.shields.io/badge/GitHub-Discussions-8250DF?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/discussions)
