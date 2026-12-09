@@ -25,7 +25,7 @@ Turn a spare phone into a camera for Guardian Eye NVR — iOS and Android.
 [![Website](https://img.shields.io/badge/Website-WebCamera-blue?style=flat-square)](https://getguardianeye.com/products/webcamera)
 
 
-### Community and support
+## Community and support
 
 [![Discussions](https://img.shields.io/badge/GitHub-Discussions-8250DF?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/discussions)
 [![Issues](https://img.shields.io/badge/GitHub-Issues-1F883D?style=flat-square&logo=github)](https://github.com/GuardianEye-Official/Guardian.Eye/issues)
