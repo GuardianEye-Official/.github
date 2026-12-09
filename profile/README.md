@@ -1,4 +1,4 @@
-<p align="center"><img src="https://getguardianeye.com/images/logo-mark.png" width="112" alt="Guardian Eye logo"></p>
+# <img src="https://getguardianeye.com/images/logo-mark.png" width="36" align="top" alt=""> Guardian Eye
 
 **Privacy-first video surveillance for Windows, Linux & macOS**
 
